@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["mcp__atlassian__searchJiraIssuesUsingJql"],
+    "deny": ["mcp__atlassian__createJiraIssue"]
+  }
+}

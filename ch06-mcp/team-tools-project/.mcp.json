@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "team-tools": {
+      "command": "uv",
+      "args": ["run", "--directory", "team-tools", "python", "team_tools_server.py"],
+      "env": {
+        "DEPLOY_API_TOKEN": "${DEPLOY_API_TOKEN}"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+// 본문 6.3.3 발췌: .mcp.json의 team-tools 서버 항목 중 args 한 줄
+// 단독 파일이 아닙니다. team-tools-project/.mcp.json의 "args"를 이 형태로 바꾸고,
+// 각자 환경에서 TEAM_TOOLS_DIR에 team-tools 디렉터리의 절대 경로를 넣습니다.
+{
+  "args": ["run", "--directory", "${TEAM_TOOLS_DIR}", "python", "team_tools_server.py"]
+}

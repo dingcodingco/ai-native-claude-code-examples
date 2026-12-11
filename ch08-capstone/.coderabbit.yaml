@@ -1,0 +1,5 @@
+# .coderabbit.yaml
+language: "ko-KR"
+reviews:
+  profile: "chill"
+tone_instructions: "정중하지만 구체적으로. 수정 제안에는 근거를 함께 적는다."
