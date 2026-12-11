@@ -41,8 +41,9 @@ if (filePath.includes('src/db/migrations/') && (toolName === 'Edit' || toolName 
   process.exit(2);
 }
 
-// 규칙 3: 서비스 파일은 @author 주석 필수
-if (filePath.includes('src/services/') && (toolName === 'Edit' || toolName === 'Write')) {
+// 규칙 3: 새 서비스 파일은 @author 주석 필수
+// Edit 입력에는 content가 없으므로 새 파일을 만드는 Write만 검사합니다.
+if (filePath.includes('src/services/') && toolName === 'Write') {
   const content = toolInput.content || '';
   if (!content.includes('@author')) {
     console.error('문서화 규칙 위반: 서비스 파일에는 @author 주석이 있어야 합니다.');

@@ -17,4 +17,4 @@
 - `PULL_REQUEST_TEMPLATE.md`는 저장소 루트나 `.github/` 아래에 둡니다. `gh pr create`를 `--body`나 `--fill`과 함께 쓰면 템플릿 구조가 자동으로 보장되지 않으므로, 클로드에게 템플릿을 읽혀 본문을 채우게 하거나 `--template`으로 지정합니다.
 - 클로드가 `gh`를 부르려면 `Bash` 권한이 필요합니다. `permissions.allow`에 `Bash(gh:*)`를 넣으면 `gh pr merge`도 함께 허용되므로, 병합 전에 확인하려면 `permissions.ask`에 `Bash(gh pr merge *)`를 추가합니다.
 - 7.2의 지라 지시문은 6장에서 아틀라시안 MCP를 연결해 둔 상태를 전제합니다. 프로젝트 이름과 티켓 번호는 본인 환경에 맞게 바꿉니다.
-- `e2e/playwright.config.ts`는 본문 발췌라 `defineConfig`를 가져오는 import 문이 없습니다. 기존 Playwright 설정 파일에 `use.baseURL`과 `webServer` 항목을 합쳐 씁니다.
+- `e2e/playwright.config.ts`는 본문 발췌입니다. 기존 Playwright 설정 파일이 있다면 `use.baseURL`과 `webServer` 항목을 합쳐 씁니다.
